@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-071635-1884-SunPrimeQuarticRepresentations",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2a9eab238090cefae57c7b1ab966c2ff12453253af09c0cfcdd38b5f7d5eba2a",
+      "source": {
+        "revision": "cd729cdfb1f0df5d4ec598cea8a5f58c708ff576",
+        "path": "README.md",
+        "sha256": "4dd7272d42093c72079508255b5fc64d1b3cf8c124871b0e9da6505dbc9f9b55",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A390818, revision nine, lines five through seven, Conjecture one on line seven with the counting rule on line five.",
+        "prior_credit": "Zhi-Wei Sun supplied the counts and posed the questions. The positive practical number convention follows gblacher2, and eltociear separated the two conjectures. Smaran Reddy Damugatla reports finite existence checks for both conjectures."
+      },
+      "reading": {
+        "en": {
+          "statement": "Call a positive integer $m$ practical if every integer from $1$ through $m$ is a sum of distinct positive divisors of $m$. Let $D$ consist of $1$ and all odd primes. For $n\\ge1$, let $a(n)$ count ordered quadruples $(p,q,r,s)$ with $p,q,r\\in D$ and $s$ a positive integer such that $2s$ is practical and\n$$n=3\\left(\\frac{p-1}{2}\\right)^4+\\frac{(q-1)^2}{2}+\\frac{(r-1)^2}{4}+s^2.$$\n\nIs $a(n)>0$ for every positive integer $n$?",
+          "title": "A shifted prime fourth power and three squares",
+          "value": "The assertion asks whether every positive integer has a representation even after all four variables are restricted."
+        },
+        "zh": {
+          "statement": "若从 $1$ 到 $m$ 的每个整数都能表示为正整数 $m$ 的若干互异正约数之和，就称 $m$ 为实用数。令 $D$ 由 $1$ 和所有奇素数组成。 对正整数 $n$，令 $a(n)$ 为满足下述条件的有序四元组 $(p,q,r,s)$ 的个数。要求 $p,q,r\\in D$，$s$ 是正整数，$2s$ 是实用数，并且\n$$n=3\\left(\\frac{p-1}{2}\\right)^4+\\frac{(q-1)^2}{2}+\\frac{(r-1)^2}{4}+s^2.$$\n\n对每个正整数 $n$，是否都有 $a(n)>0$？",
+          "title": "移位素数的四次幂与三个平方",
+          "value": "这一猜想问，四个变量都受限时能否仍表示每一个正整数。"
+        }
+      }
+    }
+  }
 }
