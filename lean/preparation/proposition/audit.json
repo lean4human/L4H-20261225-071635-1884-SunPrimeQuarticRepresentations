@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Each allowed prime slot uses natural primality and oddness, with one included separately and two excluded. The endpoint and zero conventions were checked separately.",
+      "clause": "primality",
+      "conclusion": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The witness and identity retain the given meaning.",
+      "definitions": "Each allowed prime slot uses natural primality and oddness, with one included separately and two excluded.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "Each allowed prime slot uses natural primality and oddness, with one included separately and two excluded. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay covers every positive input through two hundred thousand but leaves the unrestricted claim open.",
+      "quantifiers": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Practical inputs are strictly positive, so zero cannot become a practical number through an empty subset. The endpoint and zero conventions were checked separately.",
+      "clause": "positive",
+      "conclusion": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The witness and identity retain the given meaning.",
+      "definitions": "Practical inputs are strictly positive, so zero cannot become a practical number through an empty subset.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "Practical inputs are strictly positive, so zero cannot become a practical number through an empty subset. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay covers every positive input through two hundred thousand but leaves the unrestricted claim open.",
+      "quantifiers": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Each positive practical input admits a sum of distinct positive divisors at every index up to the input, with the empty sum at zero. The endpoint and zero conventions were checked separately.",
+      "clause": "divisors",
+      "conclusion": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The witness and identity retain the given meaning.",
+      "definitions": "Each positive practical input admits a sum of distinct positive divisors at every index up to the input, with the empty sum at zero.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "Each positive practical input admits a sum of distinct positive divisors at every index up to the input, with the empty sum at zero. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay covers every positive input through two hundred thousand but leaves the unrestricted claim open.",
+      "quantifiers": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The three prime slots are ordered because their expressions have different weights and degrees. The endpoint and zero conventions were checked separately.",
+      "clause": "roles",
+      "conclusion": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The witness and identity retain the given meaning.",
+      "definitions": "The three prime slots are ordered because their expressions have different weights and degrees.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "The three prime slots are ordered because their expressions have different weights and degrees. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay covers every positive input through two hundred thousand but leaves the unrestricted claim open.",
+      "quantifiers": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The variable for the final square is precisely half a positive even practical number, so it is a positive natural. The endpoint and zero conventions were checked separately.",
+      "clause": "half",
+      "conclusion": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The witness and identity retain the given meaning.",
+      "definitions": "The variable for the final square is precisely half a positive even practical number, so it is a positive natural.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "The variable for the final square is precisely half a positive even practical number, so it is a positive natural. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay covers every positive input through two hundred thousand but leaves the unrestricted claim open.",
+      "quantifiers": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The expression preserves the fourth power in the first position and the three distinct square terms with their own factors and divisors. The endpoint and zero conventions were checked separately.",
+      "clause": "identity",
+      "conclusion": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The witness and identity retain the given meaning.",
+      "definitions": "The expression preserves the fourth power in the first position and the three distinct square terms with their own factors and divisors.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "The expression preserves the fourth power in the first position and the three distinct square terms with their own factors and divisors. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay covers every positive input through two hundred thousand but leaves the unrestricted claim open.",
+      "quantifiers": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The universal statement keeps the full stated index domain, finite only for the printed table and positive without cutoff for Conjecture one. The endpoint and zero conventions were checked separately.",
+      "clause": "all",
+      "conclusion": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The witness and identity retain the given meaning.",
+      "definitions": "The universal statement keeps the full stated index domain, finite only for the printed table and positive without cutoff for Conjecture one.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "The universal statement keeps the full stated index domain, finite only for the printed table and positive without cutoff for Conjecture one. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay covers every positive input through two hundred thousand but leaves the unrestricted claim open.",
+      "quantifiers": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An ordered witness tuple must satisfy the full four-slot relation for the indicated positive input. The endpoint and zero conventions were checked separately.",
+      "clause": "exists",
+      "conclusion": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The witness and identity retain the given meaning.",
+      "definitions": "An ordered witness tuple must satisfy the full four-slot relation for the indicated positive input.",
+      "dependencies": "The exact frozen source, the independent bounded integer replay and the pinned equivalence checks agree on the definitions used here.",
+      "hypotheses": "An ordered witness tuple must satisfy the full four-slot relation for the indicated positive input. Every admissibility restriction is retained.",
+      "nonvacuity": "The finite replay covers every positive input through two hundred thousand but leaves the unrestricted claim open.",
+      "quantifiers": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The fragment retains the source quantifier order.",
+      "scope_and_credit": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. Zhi-Wei Sun's revision nine is the fixed source.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bff9af0bce01793fcc971b161ec536bfc49a5408776d74a30c8a534572313c61",
+  "repository": "lean4human/L4H-20261225-071635-1884-SunPrimeQuarticRepresentations",
+  "reviewer_operation": "site-review-ttIUL7J4-zpweg07whPUg6Ztgtf2U1tPveYrhCDc8kY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The claim is existence for every positive natural input with no upper cutoff and a nonzero practical-half slot. The finite replay covers every positive input through two hundred thousand but leaves the unrestricted claim open.",
+  "source_digest": "4dd7272d42093c72079508255b5fc64d1b3cf8c124871b0e9da6505dbc9f9b55",
+  "target_id": "proposition"
+}

@@ -1,0 +1,117 @@
+{
+  "clauses": [
+    {
+      "excerpt": "each of p,q,r is either 1 or an odd prime",
+      "id": "primality",
+      "lean_fragment": "p = 1 ∨ (2 ≤ p ∧ p % 2 = 1 ∧ ∀ d : Nat, d ∣ p → d = 1 ∨ d = p)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "half of a practical number",
+      "id": "positive",
+      "lean_fragment": "0 < m ∧ ∀ k : Nat, k ≤ m",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "half of a practical number",
+      "id": "divisors",
+      "lean_fragment": "ds.Nodup ∧ (∀ d ∈ ds, 0 < d ∧ d ∣ m) ∧ ds.sum = k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "each of p,q,r is either 1 or an odd prime",
+      "id": "roles",
+      "lean_fragment": "sunAllowed p ∧ sunAllowed q ∧ sunAllowed r",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "s is half of a practical number",
+      "id": "half",
+      "lean_fragment": "sunPractical (2 * s)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3*((p-1)/2)^4 + (q-1)^2/2 + (r-1)^2/4 + s^2",
+      "id": "identity",
+      "lean_fragment": "n = 3 * ((p - 1) / 2) ^ 4 + (q - 1) ^ 2 / 2 + (r - 1) ^ 2 / 4 + s ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "for all n > 0",
+      "id": "all",
+      "lean_fragment": "∀ n : Nat, 0 < n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) > 0",
+      "id": "exists",
+      "lean_fragment": "∃ t : Nat × Nat × Nat × Nat, sunFirst n t",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-cd729cdfb1f0df5d4ec598cea8a5f58c708ff576",
+  "reading": {
+    "en": {
+      "contribution": "The assertion asks whether every positive integer has a representation even after all four variables are restricted.",
+      "credit": "Zhi-Wei Sun supplied the counts and posed the questions. The positive practical number convention follows gblacher2, and eltociear separated the two conjectures. Smaran Reddy Damugatla reports finite existence checks for both conjectures.",
+      "motivation": "Can a positive square with practical double complete every sum of the prescribed kind?",
+      "statement": "Call a positive integer $m$ practical if every integer from $1$ through $m$ is a sum of distinct positive divisors of $m$. Let $D$ consist of $1$ and all odd primes. For $n\\ge1$, let $a(n)$ count ordered quadruples $(p,q,r,s)$ with $p,q,r\\in D$ and $s$ a positive integer such that $2s$ is practical and\n$$n=3\\left(\\frac{p-1}{2}\\right)^4+\\frac{(q-1)^2}{2}+\\frac{(r-1)^2}{4}+s^2.$$\n\nIs $a(n)>0$ for every positive integer $n$?",
+      "title": "A shifted prime fourth power and three squares"
+    },
+    "zh": {
+      "contribution": "这一猜想问，四个变量都受限时能否仍表示每一个正整数。",
+      "credit": "孙智伟给出数表并提出问题。正实用数的约定参考了 gblacher2 的表述。eltociear 分列了两个猜想。Smaran Reddy Damugatla 报告了两个猜想在有限范围内的存在性检验。",
+      "motivation": "对每个正整数，能否选出规定的前三项，再用一个正整数的平方补足，且这个正整数的两倍为实用数？",
+      "statement": "若从 $1$ 到 $m$ 的每个整数都能表示为正整数 $m$ 的若干互异正约数之和，就称 $m$ 为实用数。令 $D$ 由 $1$ 和所有奇素数组成。 对正整数 $n$，令 $a(n)$ 为满足下述条件的有序四元组 $(p,q,r,s)$ 的个数。要求 $p,q,r\\in D$，$s$ 是正整数，$2s$ 是实用数，并且\n$$n=3\\left(\\frac{p-1}{2}\\right)^4+\\frac{(q-1)^2}{2}+\\frac{(r-1)^2}{4}+s^2.$$\n\n对每个正整数 $n$，是否都有 $a(n)>0$？",
+      "title": "移位素数的四次幂与三个平方"
+    }
+  },
+  "repository": "lean4human/L4H-20261225-071635-1884-SunPrimeQuarticRepresentations",
+  "review_scope": {
+    "boundary_cases": "The input starts at one and there is no upper bound.",
+    "correspondence": {
+      "conclusion": "There is an admissible quadruple.",
+      "correspondence": "A duplicate-free list of positive divisors with a prescribed sum implements the subset condition for a practical number. The empty list realizes zero. The primality test requires at least two and excludes every divisor other than one and the number itself. One is separately allowed. All allowed prime parameters are odd and at least one. Subtraction is therefore exact and the shifted squares are divisible by four. Each term in the sum is nonnegative and bounds its own parameter for fixed input. Positivity of the representation count is equivalent to existence of an ordered quadruple.",
+      "definitions": "Choose three parameters independently from one and the odd primes. The final square has positive integer base whose double is practical. The positions are ordered.",
+      "hypotheses": "Every positive integer.",
+      "reviewer": "site-review-ttIUL7J4-zpweg07whPUg6Ztgtf2U1tPveYrhCDc8kY",
+      "scope": "The input starts at one and there is no upper bound.",
+      "source_statement": "Call a positive integer $m$ practical if every integer from $1$ through $m$ is a sum of distinct positive divisors of $m$. Let $D$ consist of $1$ and all odd primes. For $n\\ge1$, let $a(n)$ count ordered quadruples $(p,q,r,s)$ with $p,q,r\\in D$ and $s$ a positive integer such that $2s$ is practical and\n$$n=3\\left(\\frac{p-1}{2}\\right)^4+\\frac{(q-1)^2}{2}+\\frac{(r-1)^2}{4}+s^2.$$\n\nIs $a(n)>0$ for every positive integer $n$?"
+    },
+    "dependencies": "Natural numbers, divisors, lists without duplicates, sums, order and powers.",
+    "domains": "Choose three parameters independently from one and the odd primes. The final square has positive integer base whose double is practical. The positions are ordered.",
+    "nonvacuity": "Input one uses four ones since two is practical. The first three summands then vanish and the last square is one.",
+    "preparer": "site-publication-cd729cdfb1f0df5d4ec598cea8a5f58c708ff576",
+    "reviewer": "site-review-ttIUL7J4-zpweg07whPUg6Ztgtf2U1tPveYrhCDc8kY",
+    "source_sha256": "4dd7272d42093c72079508255b5fc64d1b3cf8c124871b0e9da6505dbc9f9b55",
+    "target_digest": "2a9eab238090cefae57c7b1ab966c2ff12453253af09c0cfcdd38b5f7d5eba2a"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhi-Wei Sun"
+    ],
+    "locator": "Zhi-Wei Sun, OEIS A390818, revision nine, lines five through seven, Conjecture one on line seven with the counting rule on line five.",
+    "path": "README.md",
+    "prior_credit": "Zhi-Wei Sun supplied the counts and posed the questions. The positive practical number convention follows gblacher2, and eltociear separated the two conjectures. Smaran Reddy Damugatla reports finite existence checks for both conjectures.",
+    "revision": "cd729cdfb1f0df5d4ec598cea8a5f58c708ff576",
+    "sha256": "4dd7272d42093c72079508255b5fc64d1b3cf8c124871b0e9da6505dbc9f9b55"
+  },
+  "source_digest": "4dd7272d42093c72079508255b5fc64d1b3cf8c124871b0e9da6505dbc9f9b55",
+  "sources": {
+    "README.md": {
+      "sha256": "4dd7272d42093c72079508255b5fc64d1b3cf8c124871b0e9da6505dbc9f9b55"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Init\n\ndef sunPractical (m : Nat) : Prop :=\n  0 < m ∧ ∀ k : Nat, k ≤ m →\n    ∃ ds : List Nat, ds.Nodup ∧ (∀ d ∈ ds, 0 < d ∧ d ∣ m) ∧ ds.sum = k\n\ndef sunAllowed (p : Nat) : Prop :=\n  p = 1 ∨ (2 ≤ p ∧ p % 2 = 1 ∧ ∀ d : Nat, d ∣ p → d = 1 ∨ d = p)\n\ndef sunFirst (n : Nat) (t : Nat × Nat × Nat × Nat) : Prop :=\n  let (p, q, r, s) := t\n  sunAllowed p ∧ sunAllowed q ∧ sunAllowed r ∧ sunPractical (2 * s) ∧\n    n = 3 * ((p - 1) / 2) ^ 4 + (q - 1) ^ 2 / 2 + (r - 1) ^ 2 / 4 + s ^ 2\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : Nat, 0 < n → ∃ t : Nat × Nat × Nat × Nat, sunFirst n t\n",
+    "state": "preparing",
+    "target_digest": "2a9eab238090cefae57c7b1ab966c2ff12453253af09c0cfcdd38b5f7d5eba2a"
+  },
+  "target_id": "proposition"
+}
